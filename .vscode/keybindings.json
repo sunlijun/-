@@ -1,0 +1,16 @@
+[
+  {
+    "key": "ctrl+shift+o",
+    "command": "workbench.action.tasks.runTask",
+    "args": "Open in Browser"
+  },
+  {
+    "key": "ctrl+shift+b",
+    "command": "workbench.action.tasks.runTask",
+    "args": "Start Dev Server and Open Browser"
+  },
+  {
+    "key": "alt+shift+p",
+    "command": "simpleBrowser.show"
+  }
+]

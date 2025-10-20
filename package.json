@@ -1,0 +1,26 @@
+{
+  "name": "cursor-browser-button-demo",
+  "version": "1.0.0",
+  "description": "Cursor 浏览器按钮打开项目代码的演示项目",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo '启动开发服务器...' && python -m http.server 3000 2>/dev/null || python3 -m http.server 3000 2>/dev/null || npx serve -l 3000",
+    "dev": "npm run start",
+    "open": "node scripts/open-browser.js",
+    "open:bash": "bash scripts/open-browser.sh",
+    "serve": "npx serve -l 3000",
+    "browser": "npm run open",
+    "start:open": "npm run start & sleep 2 && npm run open"
+  },
+  "keywords": [
+    "cursor",
+    "browser",
+    "development",
+    "preview"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
